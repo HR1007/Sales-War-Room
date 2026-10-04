@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sales War Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-overview" viewBox="0 0 20 16"><rect width="7" height="7" rx="2" fill="currentColor"/><rect x="9" width="7" height="7" rx="2" fill="currentColor"/><rect y="9" width="7" height="7" rx="2" fill="currentColor"/><rect x="9" y="9" width="7" height="7" rx="2" fill="currentColor"/></symbol>
+  <symbol id="i-regions" viewBox="0 0 20 16"><rect width="7" height="16" rx="2" fill="currentColor"/><rect x="9" width="7" height="7" rx="2" fill="currentColor"/><rect x="9" y="9" width="7" height="7" rx="2" fill="currentColor"/></symbol>
+  <symbol id="i-products" viewBox="0 0 20 16"><rect y="8" width="4" height="8" rx="1" fill="currentColor"/><rect x="6" y="1" width="4" height="15" rx="1" fill="currentColor"/><rect x="12" y="5" width="4" height="11" rx="1" fill="currentColor"/></symbol>
+  <symbol id="i-team" viewBox="0 0 20 16"><rect y="5.5" width="4.4" height="5" rx="2.2" fill="currentColor"/><rect x="6.4" y="4" width="7.1" height="8" rx="3.55" fill="currentColor"/><rect x="15.6" y="5.5" width="4.4" height="5" rx="2.2" fill="currentColor"/></symbol>
+  <symbol id="i-tx" viewBox="0 0 20 16"><rect y="1" width="16" height="2" rx="1" fill="currentColor"/><rect y="5" width="12" height="2" rx="1" fill="currentColor"/><rect y="9" width="16" height="2" rx="1" fill="currentColor"/><rect y="13" width="9" height="2" rx="1" fill="currentColor"/></symbol>
+  <symbol id="i-tasks" viewBox="0 0 20 16"><rect x="4" y="2" width="12" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="6" width="4" height="4" rx="1" fill="currentColor"/></symbol>
+  <symbol id="i-reports" viewBox="0 0 20 16"><rect x="4.5" y="1" width="11" height="14" rx="1.5" fill="none" stroke="currentColor"/><rect x="6" y="4.5" width="7" height="1" rx=".5" fill="currentColor"/><rect x="6" y="7.5" width="7" height="1" rx=".5" fill="currentColor"/><rect x="6" y="10.5" width="4" height="1" rx=".5" fill="currentColor"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 20 16"><rect y="3" width="5" height="2" rx="1" fill="currentColor"/><rect x="7" y="2" width="4" height="4" rx="2" fill="currentColor"/><rect x="13" y="3" width="3" height="2" rx="1" fill="currentColor"/><rect y="11" width="2" height="2" rx="1" fill="currentColor"/><rect x="4" y="10" width="4" height="4" rx="2" fill="currentColor"/><rect x="10" y="11" width="6" height="2" rx="1" fill="currentColor"/></symbol>
+  <symbol id="logo" viewBox="0 0 96 96"><rect x="17" y="20" width="62" height="42" rx="7" fill="none" stroke="#17181a" stroke-width="6"/><path d="M48 62V72M36 75H60" fill="none" stroke="#17181a" stroke-width="6" stroke-linecap="round"/><polyline points="28,52 39,43 49,47 61,35" fill="none" stroke="#17181a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="64" cy="33" r="6" fill="#cc2e33"/></symbol>
+</svg>
+
+<div class="app">
+  <aside class="side" aria-label="主要導覽">
+    <div class="brand"><span class="mark"><svg><use href="#logo"/></svg></span><div><b>銷售戰情室</b><small>Sales War Room</small></div></div>
+    <div><div class="group-label">分析 ANALYSE</div><nav class="nav" id="nav-a"></nav></div>
+    <div><div class="group-label">作業 WORK</div><nav class="nav" id="nav-w"></nav></div>
+    <div><div class="group-label">系統 SYSTEM</div><nav class="nav" id="nav-s"></nav></div>
+    <div class="me"><span class="avatar">高</span><div><b>高X文</b><small>中區銷售主管</small></div></div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <span class="mark mobile-mark"><svg><use href="#logo"/></svg></span>
+      <div class="titles"><h1 id="page-title">總覽 · 2023 年 9 月</h1><p id="page-sub">區域銷售主管檢視 · 中區</p></div>
+      <div class="top-actions">
+        <span class="stamp num">更新 09/30 23:50</span>
+        <div class="seg" role="group" aria-label="主題">
+          <button type="button" data-theme-set="light" aria-label="亮色主題" title="亮色">☀</button>
+          <button type="button" data-theme-set="dark" aria-label="暗色主題" title="暗色">☾</button>
+          <button type="button" data-theme-set="system" aria-label="跟隨系統" title="跟隨系統">⌂</button>
+        </div>
+        <button type="button" class="btn btn-secondary" id="export-top">⤓ 匯出</button>
+        <button type="button" class="btn btn-primary" id="new-report">＋ 建立報表</button>
+      </div>
+    </header>
+
+    <div class="filters" id="filters" aria-label="篩選條件">
+      <label class="select"><span class="sr" hidden>期間</span><select id="f-period" aria-label="期間"><option value="2023-09">期間：2023 年 9 月</option><option value="2023-08">期間：2023 年 8 月</option></select></label>
+      <label class="select"><select id="f-region" aria-label="區域"><option value="all">區域：全部</option><option value="北區">區域：北區</option><option value="中區" selected>區域：中區</option><option value="南區">區域：南區</option></select></label>
+      <label class="select"><select id="f-product" aria-label="產品線"><option value="all">產品線：全部</option><option>CO-100</option><option>CO-200</option><option>CO-300</option><option>CO-400</option><option>CO-500</option></select></label>
+      <label class="select"><select id="f-rep" aria-label="業務員"><option value="all">業務員：全部</option></select></label>
+      <span id="chips" style="display:contents"></span>
+      <button type="button" class="btn btn-text" id="clear-all" hidden>清除全部</button>
+    </div>
+
+    <main class="content" id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<nav class="tabbar" aria-label="手機導覽" id="tabbar"></nav>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div id="modal-root"></div>
+
+<script src="js/utils.js"></script>
+<script src="js/data.js"></script>
+<script src="js/state.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/components.js"></script>
+<script src="js/views/overview.js"></script>
+<script src="js/views/regions.js"></script>
+<script src="js/views/products.js"></script>
+<script src="js/views/team.js"></script>
+<script src="js/views/transactions.js"></script>
+<script src="js/views/followups.js"></script>
+<script src="js/views/reports.js"></script>
+<script src="js/views/builder.js"></script>
+<script src="js/views/settings.js"></script>
+<script src="js/views/rules.js"></script>
+<script src="js/views/more.js"></script>
+<script src="js/render.js"></script>
+<script src="js/events.js"></script>
+<script src="js/dialog.js"></script>
+<script src="js/toast.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
