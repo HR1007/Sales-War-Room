@@ -12,7 +12,7 @@ function transactions(){
     <article class="kpi"><span class="label">筆數 · 筆（示意樣本）</span><span class="value num">${list.length}</span><span class="foot">${esc(scope)} · 2023 年 9 月</span></article>
     <article class="kpi"><span class="label">金額 · NT$</span><span class="value num">${fmt(total)}</span><span class="foot">依目前篩選條件加總</span></article>
   </div>
-  <section class="panel">${panelHead('交易明細',`${list.length} 筆 · 依${state.txSort==='amount'?'金額由高到低':'日期新到舊'}排序`,`<div style="display:flex;gap:8px"><button type="button" class="btn btn-secondary" id="sort">${state.txSort==='amount'?'改依日期':'改依金額'}</button><button type="button" class="btn btn-secondary" data-export="1">⤓ 匯出</button></div>`)}
+  <section class="panel">${panelHead('交易明細',`${list.length} 筆 · 依${state.txSort==='amount'?'金額由高到低':'日期新到舊'}排序`,`<div style="display:flex;gap:8px"><button type="button" class="btn btn-secondary" id="sort">${state.txSort==='amount'?'改依日期':'改依金額'}</button><button type="button" class="btn btn-secondary" data-export="1"><svg aria-hidden="true"><use href="#i-export"/></svg>匯出</button></div>`)}
     ${shown.length?`<div class="tx-list">${shown.map(t=>`<div class="tx"><span class="d num">${t[0]}</span><span class="who">${t[1]}</span><span class="meta">${t[2]} ${t[3]} · ${t[4]} · ${t[5]} · ${t[7]}</span><span class="amt num">${fmt(t[8])}</span></div>`).join('')}</div>`:
       `<div class="empty">沒有符合的交易。${esc(scope)}＋目前的產品線／業務員條件在 9 月沒有成交紀錄。<br><button type="button" class="btn btn-secondary" style="margin-top:12px" id="loosen">放寬篩選</button></div>`}
     ${list.length>state.shown?`<button type="button" class="btn btn-secondary btn-lg" style="width:100%;justify-content:center;margin-top:12px" id="more">載入更多（還有 ${list.length-state.shown} 筆）</button>`:''}

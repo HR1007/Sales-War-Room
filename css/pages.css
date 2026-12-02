@@ -89,6 +89,9 @@
 .tcard .mini{border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:6px;height:74px}
 .tcard .mini i{display:block;height:5px;border-radius:3px}
 .tcard span{font-size:12px;font-weight:500}
+.tcard .tl{display:flex;align-items:center;gap:6px}
+.tcard .tl svg{width:16px;height:16px;flex:none}
+.tcard[aria-pressed="true"] .tl{--duo:.22}
 .themes p{margin:0;color:var(--muted);font-size:12px}
 
 /* rules */
@@ -111,7 +114,7 @@
 /* more menu */
 .more-list{display:flex;flex-direction:column}
 .more-list button{display:flex;align-items:center;gap:12px;height:52px;border:0;border-bottom:1px solid var(--border);background:none;text-align:left;color:var(--ink);font-size:14px;padding:0 4px}
-.more-list button svg{width:20px;height:16px;color:var(--faint)}
+.more-list button svg{width:20px;height:20px;flex:none;color:var(--faint)}
 .more-list button::after{content:'›';margin-left:auto;color:var(--faint);font-size:18px}
 
 @media (max-width:1199px){

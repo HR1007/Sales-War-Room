@@ -9,9 +9,11 @@
 .group-label{font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--dim);padding:0 10px 4px}
 .nav{display:flex;flex-direction:column;gap:4px}
 .nav button{display:flex;align-items:center;gap:10px;height:36px;padding:0 10px;border:0;border-radius:9px;background:transparent;color:var(--muted);text-align:left;width:100%}
-.nav button svg{width:20px;height:16px;flex:none;color:var(--faint)}
+.nav button svg{width:20px;height:20px;flex:none;color:var(--faint)}
+/* 圖示裡標了 .duo 的那一塊：平常透明，目前所在頁／被選取時填淡色 */
+.duo{fill:currentColor;fill-opacity:var(--duo,0)}
 .nav button:hover{background:var(--raised)}
-.nav button[aria-current="page"]{background:var(--accent-soft);color:var(--ink);font-weight:600}
+.nav button[aria-current="page"]{background:var(--accent-soft);color:var(--ink);font-weight:600;--duo:.22}
 .nav button[aria-current="page"] svg{color:var(--accent-ink)}
 .nav .count{margin-left:auto;min-width:22px;height:18px;padding:0 6px;border-radius:9px;background:var(--warn-bg);color:var(--warn);font-size:10px;font-weight:700;display:grid;place-items:center}
 .me{margin-top:auto;display:flex;gap:10px;align-items:center;padding:8px 6px}
@@ -27,9 +29,11 @@
 .top-actions{display:flex;gap:10px;align-items:center}
 .stamp{font-size:11px;color:var(--faint);white-space:nowrap}
 .seg{display:flex;gap:2px;padding:3px;border-radius:9px;background:var(--raised)}
-.seg button{border:0;background:transparent;border-radius:6px;height:26px;min-width:34px;padding:0 8px;color:var(--muted);font-size:13px}
-.seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.seg button{border:0;background:transparent;border-radius:6px;height:26px;min-width:34px;padding:0 8px;color:var(--muted);font-size:13px;display:grid;place-items:center}
+.seg button svg{width:16px;height:16px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);--duo:.25}
 .btn{height:32px;padding:0 14px;border-radius:9px;border:1px solid transparent;font-size:12px;font-weight:500;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.btn svg{width:16px;height:16px;flex:none;margin-left:-2px}
 .btn-primary{background:var(--accent);color:var(--on-accent);font-weight:600}
 .btn-primary:hover{filter:brightness(1.06)}
 .btn-secondary{background:var(--raised);color:var(--ink);border-color:var(--border)}

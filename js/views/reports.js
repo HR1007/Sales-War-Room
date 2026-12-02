@@ -12,7 +12,7 @@ function reportsView(){
     ${kpi('訂閱人數 · 人','23','<span class="delta up">含 2 個群組</span><span>最多：全區週報</span>',100,'--c1','平均每份報表 7 人')}
     ${kpi('最近一次匯出','CSV','<span class="delta warn num">09/30 16:20</span><span>台中市 · 186 筆</span>',80,'--warn','42 KB · 保留 30 天',true)}
   </div>
-  <section class="panel">${panelHead('報表清單','排程中的報表會依設定自動寄送；停用不會刪除設定，可以隨時重新啟用。',`<button type="button" class="btn btn-primary" data-go="builder">＋ 建立報表</button>`)}
+  <section class="panel">${panelHead('報表清單','排程中的報表會依設定自動寄送；停用不會刪除設定，可以隨時重新啟用。',`<button type="button" class="btn btn-primary" data-go="builder"><svg aria-hidden="true"><use href="#i-plus"/></svg>建立報表</button>`)}
     <div class="table-wrap"><table><thead><tr><th>報表名稱</th><th>類型</th><th>排程</th><th class="r">收件人</th><th>上次寄送</th><th>狀態</th><th>動作</th></tr></thead><tbody>
     ${list.length?list.map(r=>{const i=reports.indexOf(r);const st=r.status==='排程中'?'st-on':r.status==='已停用'?'st-off':'st-done';
       const act=r.status==='排程中'?`<button type="button" class="link" data-rep-pause="${i}">停用</button>`:r.status==='已停用'?`<button type="button" class="link" data-rep-resume="${i}">重新啟用</button>`:`<button type="button" class="link" data-rep-again="${i}">再匯出一次</button>`;

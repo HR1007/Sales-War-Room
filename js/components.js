@@ -3,7 +3,7 @@ const delta=(v,suffix='%',d=1)=>`<span class="delta ${v>=0?'up':'down'} num">${v
 const pctTxt=v=>`<span class="num ${v>=0?'txt-up':'txt-down'}">${v>=0?'▲':'▼'} ${Math.abs(v)}%</span>`;
 const kpi=(label,value,row,meterW,meterC,foot,word)=>`<article class="kpi"><span class="label">${label}</span><span class="${word?'big-word':'value num'}">${value}</span><div class="row">${row}</div><div class="meter"><i style="width:${meterW}%;background:var(${meterC})"></i></div><span class="foot num">${foot}</span></article>`;
 const panelHead=(t,s,right='')=>`<div class="panel-head"><div><h2>${t}</h2>${s?`<p>${s}</p>`:''}</div>${right}</div>`;
-const exportBtn=`<button type="button" class="btn-text btn" data-export="1">⤓ 匯出</button>`;
+const exportBtn=`<button type="button" class="btn-text btn" data-export="1"><svg aria-hidden="true"><use href="#i-export"/></svg>匯出</button>`;
 const narrowNow=()=>window.matchMedia('(max-width:767px)').matches;
 const achColor=p=>p>=95?'var(--pos)':p>=85?'var(--warn)':'var(--neg)';
 

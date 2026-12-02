@@ -18,7 +18,7 @@ function renderNav(){
   });
   $('#tabbar').innerHTML=TABS.map(([key,label,icon])=>{
     const on=key==='more'?MORE_VIEWS.includes(state.view):cur===key;
-    return `<button type="button" data-go="${key}" ${on?'aria-current="page"':''}>${icon?`<svg aria-hidden="true"><use href="#${icon}"/></svg>`:'<span class="more" aria-hidden="true">☰</span>'}${label}</button>`;
+    return `<button type="button" data-go="${key}" ${on?'aria-current="page"':''}>${icon?`<svg aria-hidden="true"><use href="#${icon}"/></svg>`:'<svg aria-hidden="true"><use href="#i-more"/></svg>'}${label}</button>`;
   }).join('');
 }
 function go(view,opts={}){
