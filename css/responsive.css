@@ -16,8 +16,7 @@
   .app{grid-template-columns:minmax(0,1fr)}
   .side{display:none}
   .top{padding:10px 16px}
-  .top .mobile-mark{display:grid;width:30px;height:30px;border-radius:8px}
-  .top .mobile-mark svg{width:22px;height:22px}
+  .top .mobile-mark{display:grid;width:30px;height:30px}
   .top-actions .btn-primary,.top-actions .btn-secondary{display:none}
   .filters{padding:10px 16px;flex-wrap:nowrap;overflow-x:auto}
   .select select{height:32px;font-size:12px}
