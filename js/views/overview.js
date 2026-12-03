@@ -1,7 +1,7 @@
 /* ================= 總覽 ================= */
 function insightHTML(){
   if(state.insight==='dismissed') return `<section class="insight" aria-label="洞察"><div class="assigned">已忽略本則洞察。這會記成一次「誤報」，用來調整規則門檻。</div></section>`;
-  if(state.insight==='assigned'){const a=state.assigned;return `<section class="insight" aria-label="洞察"><div class="body"><span class="badge up">已指派</span><h3>中區達成率 77.7%，連續兩個月低於 85%</h3><div class="assigned"><span class="tick">✓</span><span>任務 #${a.id} 已交給 <b>${esc(a.owner)}</b>，${esc(a.due)} 到期。</span></div></div><div class="actions"><button type="button" class="btn btn-secondary btn-lg" data-go="followups">看跟進任務</button></div></section>`}
+  if(state.insight==='assigned'){const a=state.assigned;return `<section class="insight" aria-label="洞察"><div class="body"><span class="badge up">已指派</span><h3>中區達成率 77.7%，連續兩個月低於 85%</h3><div class="assigned"><span class="tick">✓</span><span>任務 #${a.id} 已指派給 <b>${esc(a.owner)}</b>，${esc(a.due)} 到期。</span></div></div><div class="actions"><button type="button" class="btn btn-secondary btn-lg" data-go="followups">看跟進任務</button></div></section>`}
   return `<section class="insight" aria-label="需要注意的洞察"><div class="body"><span class="badge warn">需要注意</span><h3>中區達成率 77.7%，連續兩個月低於 85%</h3><p>主因是 CO-400 會議室預約在中區月減 31%（台中市減少 NT$18 萬）。同期北區同一產品成長 9%，問題看起來不在產品本身，而在中區的跟單節奏。</p></div>
     <div class="actions"><button type="button" class="btn btn-primary btn-lg" data-assign="1">指派跟進</button><button type="button" class="btn btn-secondary btn-lg" data-go="transactions" data-county="台中市">看中區明細</button><button type="button" class="btn btn-text btn-lg" id="dismiss">忽略本則</button></div></section>`;
 }
